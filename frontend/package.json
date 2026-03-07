@@ -15,7 +15,7 @@
   "dependencies": {
     "axios": "^1.13.5",
     "bootstrap": "^5.3.3",
-    "firebase": "^11.5.0",
+    "firebase": "^12.10.0",
     "gh-pages": "^6.3.0",
     "paper": "^0.12.18",
     "react": "^19.2.4",
